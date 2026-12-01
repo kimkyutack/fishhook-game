@@ -607,6 +607,7 @@ export class GameWorldDO extends DurableObject<Env> {
       p.motion = "idle";
       p.stateAt = now;
       delete p.castStartedAt;
+      delete p.castWater;
       this.setPlayer(p);
     }
     return cancelled;
